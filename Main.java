@@ -80,19 +80,20 @@ public class Main {
                     break;
 
                 case 8:
-                    System.out.println("Hash Table module coming soon.");
+                    HashTableDemo.showMenu(originalVehicles, input);
                     break;
 
                 case 9:
-                    System.out.println("Binary Search Tree module coming soon.");
+                    BinarySearchTreeDemo.showMenu(originalVehicles, input);
                     break;
 
                 case 10:
-                    System.out.println("Heap module coming soon.");
+                    HeapDemo.showMenu(originalVehicles, input);
                     break;
 
+
                 case 11:
-                    System.out.println("Graph module coming soon.");
+                    GraphDemo.showMenu(originalVehicles, input);
                     break;
 
                 case 12:
