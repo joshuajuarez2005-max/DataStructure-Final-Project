@@ -1,7 +1,8 @@
+
 # Java compiled files
 *.class
 
-# Maven build output
+# Maven build folder
 target/
 
 # VS Code settings
